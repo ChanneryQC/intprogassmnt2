@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zouln | The Collection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/category.css">
+</head>
+<body>
+
+    
+    <nav class="navbar">
+        <div class="nav-left">
+            <button class="hamburger-btn" onclick="toggleMenu()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+            </button>
+        </div>
+        <div class="nav-center">
+            <a href="index.html" class="logo">Zouln</a>
+        </div>
+        <div class="nav-right">
+            <a href="cart.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg></a>
+        </div>
+    </nav>
+
+   
+    <div class="drawer-overlay" id="drawerOverlay" onclick="toggleMenu()"></div>
+    <aside class="side-drawer" id="sideDrawer">
+        <button class="close-btn" onclick="toggleMenu()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <ul class="drawer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="category.html">Our Collection</a></li>
+            <li><a href="about.html">Learn About Us</a></li>
+            <li><a href="appointment.html">Make an Appointment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <div class="back-container">
+            <button class="back-btn" onclick="window.history.back()">&#8592; Back</button>
+        </div>
+
+        <h1 class="category-page-header">The Collection</h1>
+        <p class="category-description">Explore our meticulously tailored silhouettes, crafted with quiet luxury and uncompromising attention to detail. Designed for the modern professional, this collection redefines corporate style. From sharply structured blazers to precision cut trousers, every piece is engineered for the boardroom empowering you with quiet confidence and timeless elegance from desk to dinner.</p>
+
+        
+        <section id="upperwear-section" class="section-divider">
+            <h2 class="sub-category-title">Upperwear</h2>
+            <div class="product-catalog-grid">
+                <div class="catalog-card" onclick="openModal('Charcoal Royale Double Breasted Blazer', 12500, 'assets/images/blazer.jpg', false)">
+                    <img src="assets/images/blazer.jpg" alt="Charcoal Royale Blazer">
+                    <p class="catalog-card-title">Charcoal Royale Double Breasted Blazer</p>
+                    <p class="catalog-card-price">$12,500 USD</p>
+                </div>
+                <div class="catalog-card" onclick="openModal('Sovereign Tailored Overcoat', 18000, 'assets/images/longcoat.jpg', false)">
+                    <img src="assets/images/longcoat.jpg" alt="Sovereign Tailored Overcoat">
+                    <p class="catalog-card-title">Sovereign Tailored Overcoat</p>
+                    <p class="catalog-card-price">$18,000 USD</p>
+                </div>
+                <div class="catalog-card" onclick="openModal('Zephyr Linen Button Down', 5200, 'assets/images/linenbuttondown.jpg', false)">
+                    <img src="assets/images/linenbuttondown.jpg" alt="Zephyr Linen Button Down">
+                    <p class="catalog-card-title">Zephyr Linen Button Down</p>
+                    <p class="catalog-card-price">$5,200 USD</p>
+                </div>
+                <div class="catalog-card" onclick="openModal('Pointed Collar Silhouette Blouse', 6500, 'assets/images/pointed collar.jpg', false)">
+                    <img src="assets/images/pointedcollar.jpg" alt="Pointed Collar Blouse">
+                    <p class="catalog-card-title">Pointed Collar Silhouette Blouse</p>
+                    <p class="catalog-card-price">$6,500 USD</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="bottomwear-section" class="section-divider">
+            <h2 class="sub-category-title">Bottomwear</h2>
+            <div class="product-catalog-grid">
+                <div class="catalog-card" onclick="openModal('Titanium Heathered Straight Leg Trouser', 3200, 'assets/images/trouser1.jpg', false)">
+                    <img src="assets/images/trouser1.jpg" alt="Titanium Heathered Trouser">
+                    <p class="catalog-card-title">Titanium Heathered Straight Leg Trouser</p>
+                    <p class="catalog-card-price">$3,200 USD</p>
+                </div>
+                <div class="catalog-card" onclick="openModal('Cerulean Vintage Wash Denim', 3100, 'assets/images/denimjean.jpg', false)">
+                    <img src="assets/images/denimjean.jpg" alt="Cerulean Vintage Wash Denim">
+                    <p class="catalog-card-title">Cerulean Vintage Wash Denim</p>
+                    <p class="catalog-card-price">$3,100 USD</p>
+                </div>
+                <div class="catalog-card" onclick="openModal('Wide Brim Denim Trouser', 3500, 'assets/images/wide trouser.jpg', false)">
+                    <img src="assets/images/widetrouser.jpg" alt="Wide Brim Denim Trouser">
+                    <p class="catalog-card-title">Wide Brim Denim Trouser</p>
+                    <p class="catalog-card-price">$3,500 USD</p>
+                </div>
+                <div class="catalog-card" onclick="openModal('Sterling Fluid Drape Trouser', 3450, 'assets/images/trouser3.jpg', false)">
+                    <img src="assets/images/trouser3.jpg" alt="Sterling Fluid Drape Trouser">
+                    <p class="catalog-card-title">Sterling Fluid Drape Trouser</p>
+                    <p class="catalog-card-price">$3,450 USD</p>
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="bags-section" class="section-divider">
+            <h2 class="sub-category-title">Bags</h2>
+            <div class="product-catalog-grid">
+                <div class="catalog-card" onclick="openModal('Espresso Suede Voyager Briefcase', 14600, 'assets/images/voyagerbriefcase.jpg', true)">
+                    <img src="assets/images/voyagerbriefcase.jpg" alt="Espresso Suede Briefcase">
+                    <p class="catalog-card-title">Espresso Suede Voyager Briefcase</p>
+                    <p class="catalog-card-price">$14,600 USD</p>
+                </div>
+                <div class="catalog-card" onclick="openModal('Caviar Nappa Leather Baguette', 11500, 'assets/images/carry1.jpg', true)">
+                    <img src="assets/images/carry1.jpg" alt="Caviar Nappa Baguette">
+                    <p class="catalog-card-title">Caviar Nappa Leather Baguette</p>
+                    <p class="catalog-card-price">$11,500 USD</p>
+                </div>
+                <div class="catalog-card" onclick="openModal('Noir Minimalist Nappa Tote', 12800, 'assets/images/nappa3.jpg', true)">
+                    <img src="assets/images/nappa3.jpg" alt="Noir Minimalist Tote">
+                    <p class="catalog-card-title">Noir Minimalist Nappa Tote</p>
+                    <p class="catalog-card-price">$12,800 USD</p>
+                </div>
+                <div class="catalog-card" onclick="openModal('Onyx Heritage Calfskin Carryall', 16500, 'assets/images/nappatote.jpg', true)">
+                    <img src="assets/images/nappatote.jpg" alt="Onyx Heritage Carryall">
+                    <p class="catalog-card-title">Onyx Heritage Calfskin Carryall</p>
+                    <p class="catalog-card-price">$16,500 USD</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-box">
+            <button class="modal-close-btn" onclick="closeModal()">×</button>
+            <div class="modal-img-container">
+                <img id="modalImg" src="" alt="Product Image">
+            </div>
+            <div class="modal-details">
+                <p style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: rgb(153,153,153); margin-bottom: 8px;">Zouln Haute Couture</p>
+                <h2 id="modalTitle" class="modal-title">Title Here</h2>
+                <p id="modalPrice" class="modal-price">$0 USD</p>
+                
+                
+                <select id="modalSize" class="modal-select">
+                    <option value="" disabled selected>Select Size</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="XL">XL</option>
+                </select>
+
+                <select id="modalQty" class="modal-select">
+                    <option value="1">Quantity: 1</option>
+                    <option value="2">Quantity: 2</option>
+                    <option value="3">Quantity: 3</option>
+                </select>
+
+                <button class="modal-add-btn" onclick="addModalToCart()">Add to Bag</button>
+            </div>
+        </div>
+    </div>
+
+    
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="newsletter-col">
+                <h3>Join the Maison</h3>
+                <p>Receive exclusive invitations, early access, and updates.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault()">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit">→</button>
+                </form>
+            </div>
+            <div class="footer-links-grid">
+                <div class="footer-block">
+                    <h3>Client Services</h3>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+                <div class="footer-block">
+                    <h3>The Maison</h3>
+                    <a href="about.html">About Zouln</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <h2 class="footer-big-logo">Zouln</h2>
+            <p>© 2026 Zouln Haute Couture.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    
+    
+    <script>
+        
+        let currentItemName = "";
+        let currentItemPrice = 0;
+        let currentItemImg = "";
+        let isCurrentItemBag = false;
+
+        
+        function openModal(title, price, img, isBag) {
+            currentItemName = title;
+            currentItemPrice = price;
+            currentItemImg = img;
+            isCurrentItemBag = isBag;
+
+            
+            document.getElementById("modalTitle").textContent = title;
+            document.getElementById("modalPrice").textContent = "$" + price.toLocaleString() + " USD";
+            document.getElementById("modalImg").src = img;
+
+            
+            if (isBag === true) {
+                document.getElementById("modalSize").style.display = "none";
+            } else {
+                document.getElementById("modalSize").style.display = "block";
+                document.getElementById("modalSize").value = ""; 
+            }
+
+            
+            document.getElementById("productModal").classList.add("active");
+        }
+
+        function closeModal() {
+            document.getElementById("productModal").classList.remove("active");
+        }
+
+        function addModalToCart() {
+            let cart = JSON.parse(localStorage.getItem('zouln_cart')) || []; 
+            
+            
+            let size = "One Size";
+            if (isCurrentItemBag === false) {
+                size = document.getElementById('modalSize').value;
+                if(!size) size = 'M'; 
+            }
+            
+            let qty = parseInt(document.getElementById('modalQty').value);
+
+            
+            cart.push({
+                title: currentItemName,
+                price: currentItemPrice,
+                size: size,
+                qty: qty,
+                image: currentItemImg
+            });
+            
+            
+            localStorage.setItem('zouln_cart', JSON.stringify(cart));
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>
