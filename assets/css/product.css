@@ -1,0 +1,100 @@
+.product-wrapper {
+  max-width: 1400px;
+  margin: 32px auto 80px auto;
+  padding: 0 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.product-gallery {
+  position: sticky;
+  top: 100px;
+}
+
+.product-gallery-img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: contain;
+  background-color: rgb(249, 249, 249);
+}
+
+.product-details { padding-top: 24px; }
+
+.product-brand {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: rgb(153, 153, 153);
+  margin-bottom: 16px;
+}
+
+.product-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.product-price {
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  margin-bottom: 48px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgb(238, 238, 238);
+}
+
+.product-description {
+  font-size: 15px;
+  color: rgb(102, 102, 102);
+  line-height: 1.8;
+  margin-bottom: 48px;
+  text-align: justify;
+}
+
+.form-group { margin-bottom: 24px; }
+
+.form-group label {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgb(0, 0, 0);
+  margin-bottom: 12px;
+}
+
+.luxury-select {
+  width: 100%;
+  padding: 18px;
+  border: 1px solid rgb(221, 221, 221);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  background-color: rgb(255, 255, 255);
+  outline: none;
+  appearance: none;
+  border-radius: 0;
+}
+
+.add-bag-btn {
+  width: 100%;
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 22px;
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 13px;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: background 0.3s ease;
+}
+
+.add-bag-btn:hover { background-color: rgb(68, 68, 68); }
+
+@media (max-width: 1024px) {
+  .product-wrapper { grid-template-columns: 1fr; gap: 48px; }
+  .product-gallery { position: relative; top: 0; }
+}

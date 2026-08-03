@@ -1,0 +1,125 @@
+
+.about-hero {
+  max-width: 1000px;
+  margin: 32px auto 64px auto;
+  padding: 0 32px;
+  text-align: center;
+}
+
+.about-hero-img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  margin-top: 32px;
+  filter: brightness(0.9);
+}
+
+.about-story-section {
+  max-width: 800px;
+  margin: 0 auto 80px auto;
+  padding: 0 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.about-story-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.about-story-section p {
+  font-size: 16px;
+  color: rgb(102, 102, 102);
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.atelier-grid {
+  max-width: 1200px;
+  margin: 0 auto 80px auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.atelier-grid img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+}
+
+.atelier-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 24px;
+}
+
+.atelier-text p {
+  font-size: 15px;
+  color: rgb(102, 102, 102);
+  line-height: 1.7;
+}
+
+.additional-gallery {
+  max-width: 1200px;
+  margin: 0 auto 80px auto;
+  padding: 0 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.gallery-right-layout {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.gallery-right-layout img {
+  width: 50%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+}
+
+.gallery-center-layout {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.gallery-center-layout img {
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  margin-bottom: 24px;
+}
+
+.gallery-center-layout h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.gallery-center-layout p {
+  font-size: 15px;
+  color: rgb(102, 102, 102);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .gallery-right-layout img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .atelier-grid {
+    grid-template-columns: 1fr;
+  }
+}

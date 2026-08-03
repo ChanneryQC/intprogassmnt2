@@ -1,0 +1,142 @@
+/* Checkout Page Layout */
+.checkout-wrapper {
+  max-width: 1400px;
+  margin: 32px auto 80px auto;
+  padding: 0 48px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+/* Left Side: Form */
+.checkout-form-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgb(238, 238, 238);
+}
+
+.checkout-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.checkout-grid.full-width {
+  grid-template-columns: 1fr;
+}
+
+.checkout-input {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid rgb(221, 221, 221);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  outline: none;
+  background: rgb(255, 255, 255);
+  border-radius: 0;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.checkout-input:focus {
+  border-color: rgb(0, 0, 0);
+}
+
+/* Right Side: Order Summary */
+.order-summary-box {
+  background-color: rgb(249, 249, 249);
+  padding: 40px;
+}
+
+.order-summary-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 24px;
+}
+
+.summary-items {
+  margin-bottom: 24px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.summary-item-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgb(238, 238, 238);
+}
+
+.summary-item-img {
+  width: 60px;
+  height: 80px;
+  object-fit: contain;
+  background-color: rgb(255, 255, 255);
+}
+
+.summary-item-details {
+  flex-grow: 1;
+}
+
+.summary-item-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.summary-item-meta {
+  font-size: 12px;
+  color: rgb(102, 102, 102);
+}
+
+.summary-totals-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: rgb(102, 102, 102);
+  margin-bottom: 16px;
+}
+
+.summary-final-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 500;
+  color: rgb(0, 0, 0);
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid rgb(221, 221, 221);
+}
+
+.place-order-btn {
+  width: 100%;
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 22px;
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 13px;
+  cursor: pointer;
+  margin-top: 32px;
+  transition: background 0.3s ease;
+}
+
+.place-order-btn:hover {
+  background-color: rgb(68, 68, 68);
+}
+
+@media (max-width: 1024px) {
+  .checkout-wrapper {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
